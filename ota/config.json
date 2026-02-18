@@ -1,0 +1,5 @@
+{
+  "server": "http://wasuprod.local:5000",
+  "version": "0.1",
+  "animations": ["Greet", "Celebrate", "LookDown"]
+}

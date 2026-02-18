@@ -1,0 +1,5 @@
+flask
+anki_vector
+vosk
+sounddevice
+"protobuf<3.21,>=3.20" 

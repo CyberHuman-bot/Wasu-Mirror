@@ -1,0 +1,6 @@
+{
+  "ota_version": "0.1",
+  "target": "dev-unlocked",
+  "description": "Custom Wasu-Prod backend + animations",
+  "author": "Yaman"
+}
